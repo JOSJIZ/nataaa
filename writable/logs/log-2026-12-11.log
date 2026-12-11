@@ -1,0 +1,72 @@
+ERROR - 2026-12-11 14:04:12 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\xampp\htdocs\wms2\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\wms2\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), 'wms_gudang', 3306, '', 0)
+#1 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\wms2\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\xampp\htdocs\wms2\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\xampp\htdocs\wms2\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\xampp\htdocs\wms2\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\xampp\htdocs\wms2\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\xampp\htdocs\wms2\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\xampp\htdocs\wms2\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\xampp\htdocs\wms2\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 C:\xampp\htdocs\wms2\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 C:\xampp\htdocs\wms2\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 C:\xampp\htdocs\wms2\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 C:\xampp\htdocs\wms2\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 C:\xampp\htdocs\wms2\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
+ERROR - 2026-12-11 14:04:44 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'wms_gudang' in C:\xampp\htdocs\wms2\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\xampp\htdocs\wms2\system\Database\MySQLi\Connection.php(218): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'wms_gudang', 3306, '', 0)
+#1 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\xampp\htdocs\wms2\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#10 C:\xampp\htdocs\wms2\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#11 C:\xampp\htdocs\wms2\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#12 C:\xampp\htdocs\wms2\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#13 C:\xampp\htdocs\wms2\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#14 C:\xampp\htdocs\wms2\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'wms_gudang' in C:\xampp\htdocs\wms2\system\Database\MySQLi\Connection.php:255
+Stack trace:
+#0 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1734): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\xampp\htdocs\wms2\system\Database\BaseConnection.php(1754): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\xampp\htdocs\wms2\system\Database\MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\xampp\htdocs\wms2\system\CLI\SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 C:\xampp\htdocs\wms2\system\Commands\Database\Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked(Object(Closure))
+#9 C:\xampp\htdocs\wms2\system\CLI\Commands.php(72): CodeIgniter\Commands\Database\Migrate->run(Array)
+#10 C:\xampp\htdocs\wms2\system\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('migrate', Array)
+#11 C:\xampp\htdocs\wms2\system\Boot.php(461): CodeIgniter\CLI\Console->run()
+#12 C:\xampp\htdocs\wms2\system\Boot.php(183): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#13 C:\xampp\htdocs\wms2\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#14 {main}
